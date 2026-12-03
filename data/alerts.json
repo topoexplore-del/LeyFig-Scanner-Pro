@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-03 12:04:18 (Hora Colombia)",
+  "checked_at": "2026-12-03 16:31:10 (Hora Colombia)",
   "regime": {
     "regime": "BULL",
     "icon": "\ud83d\udfe2",
     "advice": "Mercado alcista \u2014 se\u00f1ales LONG operan con criterios normales.",
-    "spy_price": 739.28,
+    "spy_price": 739.27,
     "spy_sma200": 732.18,
     "spy_vs_sma200_pct": 0.97,
     "drawdown_52w_pct": -5.11,
@@ -14,91 +14,91 @@
   "signals": [],
   "watchlist": [
     {
-      "ticker": "NXPI",
+      "ticker": "EOG",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "NXPI",
+      "ticker": "APA",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "PDD",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "POWL",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "POWL",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "ANET",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "MPWR",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "PLTR",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "MPWR",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "PAC",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "YMM",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "SARO",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "CALY",
+      "ticker": "BBY",
       "failed": [
         "Analysis"
       ]
     },
     {
-      "ticker": "EWJ",
+      "ticker": "CF",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "ESGE",
+      "ticker": "COP",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "OKE",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "AR",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "NXPI",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "NXPI",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "ACN",
+      "failed": [
+        "Entry Zones"
+      ]
+    },
+    {
+      "ticker": "POWL",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "TER",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "APH",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "TOST",
+      "failed": [
+        "Ruptura ya avanzada (madurez 67%)"
+      ]
+    },
+    {
+      "ticker": "RSI",
       "failed": [
         "Radar"
       ]
