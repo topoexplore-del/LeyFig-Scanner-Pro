@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-04 06:04:03 (Hora Colombia)",
+  "checked_at": "2026-12-04 17:22:40 (Hora Colombia)",
   "regime": {
-    "regime": "BULL",
-    "icon": "\ud83d\udfe2",
-    "advice": "Mercado alcista \u2014 se\u00f1ales LONG operan con criterios normales.",
-    "spy_price": 739.18,
-    "spy_sma200": 732.18,
-    "spy_vs_sma200_pct": 0.96,
-    "drawdown_52w_pct": -5.12,
-    "realized_vol_20d": 31.5
+    "regime": "NEUTRAL",
+    "icon": "\ud83d\udfe1",
+    "advice": "Mercado en transici\u00f3n \u2014 solo se\u00f1ales de m\u00e1xima calidad (RS alto).",
+    "spy_price": 728.08,
+    "spy_sma200": 732.42,
+    "spy_vs_sma200_pct": -0.59,
+    "drawdown_52w_pct": -6.55,
+    "realized_vol_20d": 27.8
   },
   "confirmed": 0,
   "signals": [],
@@ -80,6 +80,12 @@
       ]
     },
     {
+      "ticker": "AVGO",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
       "ticker": "TER",
       "failed": [
         "Radar"
@@ -95,12 +101,6 @@
       "ticker": "TOST",
       "failed": [
         "Ruptura ya avanzada (madurez 67%)"
-      ]
-    },
-    {
-      "ticker": "RSI",
-      "failed": [
-        "Radar"
       ]
     }
   ]
