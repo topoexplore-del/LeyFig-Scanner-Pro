@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04 17:22:40 (Hora Colombia)",
+  "checked_at": "2026-12-04 22:20:56 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
@@ -10,11 +10,57 @@
     "drawdown_52w_pct": -6.55,
     "realized_vol_20d": 27.8
   },
-  "confirmed": 0,
-  "signals": [],
+  "confirmed": 1,
+  "signals": [
+    {
+      "ticker": "GRMN",
+      "composite": 85,
+      "prob": 95,
+      "buffett": 85,
+      "mos": -62.9,
+      "rs_rank": 78,
+      "asof": "2026-12-04",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "setup": "PRERUPTURA",
+      "setup_icon": "\ud83c\udfaf",
+      "setup_nombre": "Pre-ruptura (base comprimida)",
+      "setup_desc": "Rango estrecho de 9.7% en 30 velas con el precio pegado al techo $293.93; posicionamiento ANTES de la ruptura",
+      "stage": 58.0,
+      "stage_rank": 81,
+      "etapa": "TARD\u00cdA",
+      "etapa_icon": "\ud83d\udd34",
+      "upside_left": -7.2,
+      "entry_mode": "dentro de la base",
+      "pullback_pct": -0.61,
+      "zones": {
+        "entry": 288.25,
+        "tp1": 297.09,
+        "tp2": 305.93,
+        "sl": 274.99
+      },
+      "periods": [
+        "3 Meses",
+        "6 Meses"
+      ]
+    }
+  ],
   "watchlist": [
     {
+      "ticker": "SNDK",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
       "ticker": "EOG",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "VLO",
       "failed": [
         "Radar"
       ]
@@ -26,9 +72,15 @@
       ]
     },
     {
-      "ticker": "BBY",
+      "ticker": "MU",
       "failed": [
-        "Analysis"
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "MU",
+      "failed": [
+        "Radar"
       ]
     },
     {
@@ -46,11 +98,17 @@
     {
       "ticker": "OKE",
       "failed": [
-        "Radar"
+        "Sin setup temprano (movimiento ya desarrollado)"
       ]
     },
     {
       "ticker": "AR",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "TSM",
       "failed": [
         "Radar"
       ]
@@ -74,33 +132,9 @@
       ]
     },
     {
-      "ticker": "POWL",
+      "ticker": "TSM",
       "failed": [
         "Radar"
-      ]
-    },
-    {
-      "ticker": "AVGO",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "TER",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "APH",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "TOST",
-      "failed": [
-        "Ruptura ya avanzada (madurez 67%)"
       ]
     }
   ]
