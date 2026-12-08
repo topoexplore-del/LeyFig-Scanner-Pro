@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07 23:02:10 (Hora Colombia)",
+  "checked_at": "2026-12-08 02:37:35 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
@@ -10,49 +10,9 @@
     "drawdown_52w_pct": -7.44,
     "realized_vol_20d": 27.9
   },
-  "confirmed": 1,
-  "signals": [
-    {
-      "ticker": "GRMN",
-      "composite": 85,
-      "prob": 95,
-      "buffett": 85,
-      "mos": -62.9,
-      "rs_rank": 78,
-      "asof": "2026-12-04",
-      "live": null,
-      "status": null,
-      "max_chase": null,
-      "setup": "PRERUPTURA",
-      "setup_icon": "\ud83c\udfaf",
-      "setup_nombre": "Pre-ruptura (base comprimida)",
-      "setup_desc": "Rango estrecho de 9.7% en 30 velas con el precio pegado al techo $293.93; posicionamiento ANTES de la ruptura",
-      "stage": 58.0,
-      "stage_rank": 81,
-      "etapa": "TARD\u00cdA",
-      "etapa_icon": "\ud83d\udd34",
-      "upside_left": -7.2,
-      "entry_mode": "dentro de la base",
-      "pullback_pct": -0.61,
-      "zones": {
-        "entry": 288.25,
-        "tp1": 297.09,
-        "tp2": 305.93,
-        "sl": 274.99
-      },
-      "periods": [
-        "3 Meses",
-        "6 Meses"
-      ]
-    }
-  ],
+  "confirmed": 0,
+  "signals": [],
   "watchlist": [
-    {
-      "ticker": "SNDK",
-      "failed": [
-        "Radar"
-      ]
-    },
     {
       "ticker": "EOG",
       "failed": [
@@ -66,25 +26,13 @@
       ]
     },
     {
-      "ticker": "APA",
+      "ticker": "BBY",
       "failed": [
-        "Radar"
+        "Analysis"
       ]
     },
     {
-      "ticker": "MU",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "MU",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "CF",
+      "ticker": "SHEL",
       "failed": [
         "Radar"
       ]
@@ -102,19 +50,13 @@
       ]
     },
     {
-      "ticker": "AR",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "TSM",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
       "ticker": "NXPI",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "META",
       "failed": [
         "Radar"
       ]
@@ -132,7 +74,31 @@
       ]
     },
     {
-      "ticker": "TSM",
+      "ticker": "STZ",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "RDDT",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "FHI",
+      "failed": [
+        "Entry Zones"
+      ]
+    },
+    {
+      "ticker": "STLD",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "POWL",
       "failed": [
         "Radar"
       ]
