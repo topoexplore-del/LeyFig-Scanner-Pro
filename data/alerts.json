@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10 00:30:39 (Hora Colombia)",
+  "checked_at": "2026-12-10 05:14:57 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
@@ -13,49 +13,47 @@
   "confirmed": 1,
   "signals": [
     {
-      "ticker": "META",
-      "composite": 90,
+      "ticker": "SPGI",
+      "composite": 64,
       "prob": 95,
-      "buffett": 85,
-      "mos": -59.9,
-      "rs_rank": 68,
-      "asof": "2026-12-08",
+      "buffett": 90,
+      "mos": -66.3,
+      "rs_rank": 89,
+      "asof": "2026-12-09",
       "live": null,
       "status": null,
       "max_chase": null,
-      "setup": "GIRO",
-      "setup_icon": "\ud83d\udd04",
-      "setup_nombre": "Giro desde sobreventa",
-      "setup_desc": "RSI toc\u00f3 30 y gira (57) con el precio sobre su SMA200; arranque de recuperaci\u00f3n en tendencia mayor alcista",
-      "stage": 43.8,
-      "stage_rank": 70,
+      "setup": "PRERUPTURA",
+      "setup_icon": "\ud83c\udfaf",
+      "setup_nombre": "Pre-ruptura (base comprimida)",
+      "setup_desc": "Rango estrecho de 9.6% en 30 velas con el precio pegado al techo $480.66; posicionamiento ANTES de la ruptura",
+      "stage": 59.6,
+      "stage_rank": 85,
       "etapa": "TARD\u00cdA",
       "etapa_icon": "\ud83d\udd34",
-      "upside_left": 13.2,
-      "entry_mode": "al giro (ya corregido)",
-      "pullback_pct": -0.74,
+      "upside_left": 8.2,
+      "entry_mode": "dentro de la base",
+      "pullback_pct": -0.44,
       "zones": {
-        "entry": 655.7,
-        "tp1": 680.3,
-        "tp2": 704.9,
-        "sl": 618.8
+        "entry": 472.87,
+        "tp1": 483.35,
+        "tp2": 493.83,
+        "sl": 457.15
       },
       "periods": [
-        "3 Meses",
-        "6 Meses",
-        "1 A\u00f1o"
+        "3 Meses"
       ]
     }
   ],
   "watchlist": [
     {
-      "ticker": "EOG",
+      "ticker": "MU",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "CTSH",
+      "ticker": "MU",
       "failed": [
         "Radar"
       ]
@@ -79,7 +77,19 @@
       ]
     },
     {
-      "ticker": "STZ",
+      "ticker": "NXPI",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "META",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "NXPI",
       "failed": [
         "Radar"
       ]
@@ -97,25 +107,19 @@
       ]
     },
     {
+      "ticker": "TOST",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
       "ticker": "RSI",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "SEZL",
-      "failed": [
-        "Entry Zones"
-      ]
-    },
-    {
       "ticker": "CBOE",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "OVV",
       "failed": [
         "Radar"
       ]
@@ -127,15 +131,9 @@
       ]
     },
     {
-      "ticker": "CPAY",
+      "ticker": "CRS",
       "failed": [
-        "Analysis"
-      ]
-    },
-    {
-      "ticker": "TRGP",
-      "failed": [
-        "Analysis"
+        "Radar"
       ]
     }
   ]
