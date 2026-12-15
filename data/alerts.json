@@ -1,51 +1,17 @@
 {
-  "checked_at": "2026-12-15 06:52:46 (Hora Colombia)",
+  "checked_at": "2026-12-15 10:56:55 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
     "advice": "Mercado en transici\u00f3n \u2014 solo se\u00f1ales de m\u00e1xima calidad (RS alto).",
-    "spy_price": 697.43,
-    "spy_sma200": 733.32,
-    "spy_vs_sma200_pct": -4.89,
-    "drawdown_52w_pct": -10.48,
-    "realized_vol_20d": 27.9
+    "spy_price": 695.34,
+    "spy_sma200": 733.4,
+    "spy_vs_sma200_pct": -5.19,
+    "drawdown_52w_pct": -10.75,
+    "realized_vol_20d": 27.3
   },
-  "confirmed": 1,
-  "signals": [
-    {
-      "ticker": "BMI",
-      "composite": 68,
-      "prob": 95,
-      "buffett": 80,
-      "mos": -70.2,
-      "rs_rank": 97,
-      "asof": "2026-12-11",
-      "live": null,
-      "status": null,
-      "max_chase": null,
-      "setup": "PULLBACK",
-      "setup_icon": "\u21a9\ufe0f",
-      "setup_nombre": "Pullback en tendencia",
-      "setup_desc": "Corrigi\u00f3 6.6% desde $169.66 y gira al alza sobre su SMA50; entrada al inicio del siguiente tramo",
-      "stage": 45.6,
-      "stage_rank": 78,
-      "etapa": "TARD\u00cdA",
-      "etapa_icon": "\ud83d\udd34",
-      "upside_left": -10.3,
-      "entry_mode": "al giro (ya corregido)",
-      "pullback_pct": -0.79,
-      "zones": {
-        "entry": 157.15,
-        "tp1": 163.41,
-        "tp2": 169.67,
-        "sl": 147.76
-      },
-      "periods": [
-        "3 Meses",
-        "6 Meses"
-      ]
-    }
-  ],
+  "confirmed": 0,
+  "signals": [],
   "watchlist": [
     {
       "ticker": "META",
@@ -66,33 +32,15 @@
       ]
     },
     {
-      "ticker": "SEZL",
-      "failed": [
-        "Entry Zones"
-      ]
-    },
-    {
-      "ticker": "CBOE",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
       "ticker": "CRS",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "YMM",
+      "ticker": "KEYS",
       "failed": [
         "Radar"
-      ]
-    },
-    {
-      "ticker": "CSCO",
-      "failed": [
-        "Analysis"
       ]
     },
     {
@@ -114,27 +62,45 @@
       ]
     },
     {
-      "ticker": "ADP",
+      "ticker": "AMGN",
       "failed": [
         "Analysis"
       ]
     },
     {
-      "ticker": "RCL",
+      "ticker": "GD",
       "failed": [
-        "Analysis"
+        "Ruptura ya avanzada (madurez 50%)"
       ]
     },
     {
-      "ticker": "UDR",
+      "ticker": "BMI",
       "failed": [
-        "Analysis"
+        "Radar"
       ]
     },
     {
       "ticker": "SARO",
       "failed": [
         "Sin setup temprano (movimiento ya desarrollado)"
+      ]
+    },
+    {
+      "ticker": "CMCSA",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "BSCS",
+      "failed": [
+        "Game Theory"
+      ]
+    },
+    {
+      "ticker": "BSCT",
+      "failed": [
+        "Game Theory"
       ]
     }
   ]
