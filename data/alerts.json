@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16 02:20:00 (Hora Colombia)",
+  "checked_at": "2026-12-16 05:02:20 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
@@ -12,96 +12,5 @@
   },
   "confirmed": 0,
   "signals": [],
-  "watchlist": [
-    {
-      "ticker": "META",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "PDD",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "RSI",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "CRS",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "KEYS",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "QLYS",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "CORT",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "AMGN",
-      "failed": [
-        "Analysis"
-      ]
-    },
-    {
-      "ticker": "GD",
-      "failed": [
-        "Ruptura ya avanzada (madurez 50%)"
-      ]
-    },
-    {
-      "ticker": "BMI",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "CMCSA",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "LMBS",
-      "failed": [
-        "Game Theory"
-      ]
-    },
-    {
-      "ticker": "IBDU",
-      "failed": [
-        "Game Theory"
-      ]
-    },
-    {
-      "ticker": "IBTI",
-      "failed": [
-        "Game Theory"
-      ]
-    },
-    {
-      "ticker": "IBTJ",
-      "failed": [
-        "Game Theory"
-      ]
-    }
-  ]
+  "watchlist": []
 }
