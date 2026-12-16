@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-15 10:56:55 (Hora Colombia)",
+  "checked_at": "2026-12-16 02:20:00 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
     "advice": "Mercado en transici\u00f3n \u2014 solo se\u00f1ales de m\u00e1xima calidad (RS alto).",
-    "spy_price": 695.34,
-    "spy_sma200": 733.4,
-    "spy_vs_sma200_pct": -5.19,
-    "drawdown_52w_pct": -10.75,
-    "realized_vol_20d": 27.3
+    "spy_price": 697.43,
+    "spy_sma200": 733.32,
+    "spy_vs_sma200_pct": -4.89,
+    "drawdown_52w_pct": -10.48,
+    "realized_vol_20d": 27.9
   },
   "confirmed": 0,
   "signals": [],
@@ -44,12 +44,6 @@
       ]
     },
     {
-      "ticker": "PLTR",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
       "ticker": "QLYS",
       "failed": [
         "Radar"
@@ -80,25 +74,31 @@
       ]
     },
     {
-      "ticker": "SARO",
-      "failed": [
-        "Sin setup temprano (movimiento ya desarrollado)"
-      ]
-    },
-    {
       "ticker": "CMCSA",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "BSCS",
+      "ticker": "LMBS",
       "failed": [
         "Game Theory"
       ]
     },
     {
-      "ticker": "BSCT",
+      "ticker": "IBDU",
+      "failed": [
+        "Game Theory"
+      ]
+    },
+    {
+      "ticker": "IBTI",
+      "failed": [
+        "Game Theory"
+      ]
+    },
+    {
+      "ticker": "IBTJ",
       "failed": [
         "Game Theory"
       ]
