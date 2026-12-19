@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18 19:09:39 (Hora Colombia)",
+  "checked_at": "2026-12-18 20:15:35 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
@@ -10,43 +10,8 @@
     "drawdown_52w_pct": -6.64,
     "realized_vol_20d": 29.9
   },
-  "confirmed": 1,
-  "signals": [
-    {
-      "ticker": "SARO",
-      "composite": 66,
-      "prob": 95,
-      "buffett": 5,
-      "mos": -50.3,
-      "rs_rank": 97,
-      "asof": "2026-12-18",
-      "live": null,
-      "status": null,
-      "max_chase": null,
-      "setup": "PULLBACK",
-      "setup_icon": "\u21a9\ufe0f",
-      "setup_nombre": "Pullback en tendencia",
-      "setup_desc": "Corrigi\u00f3 3.1% desde $29.71 y gira al alza sobre su SMA50; entrada al inicio del siguiente tramo",
-      "stage": 50.3,
-      "stage_rank": 85,
-      "etapa": "TARD\u00cdA",
-      "etapa_icon": "\ud83d\udd34",
-      "upside_left": -5.7,
-      "entry_mode": "al giro (ya corregido)",
-      "pullback_pct": -0.56,
-      "zones": {
-        "entry": 28.62,
-        "tp1": 29.44,
-        "tp2": 30.26,
-        "sl": 27.39
-      },
-      "periods": [
-        "1 Mes",
-        "3 Meses",
-        "6 Meses"
-      ]
-    }
-  ],
+  "confirmed": 0,
+  "signals": [],
   "watchlist": [
     {
       "ticker": "SMCI",
@@ -79,6 +44,12 @@
       ]
     },
     {
+      "ticker": "TSM",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
       "ticker": "NXPI",
       "failed": [
         "Radar"
@@ -86,6 +57,18 @@
     },
     {
       "ticker": "NXPI",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "TSM",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "PDD",
       "failed": [
         "Radar"
       ]
@@ -98,36 +81,18 @@
     },
     {
       "ticker": "POWL",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "YMM",
       "failed": [
         "Radar"
       ]
     },
     {
       "ticker": "ANET",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "MPWR",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "PLTR",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "AVGO",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "ALAB",
       "failed": [
         "Radar"
       ]
