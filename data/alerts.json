@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21 17:25:31 (Hora Colombia)",
+  "checked_at": "2026-12-21 22:11:35 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
@@ -26,7 +26,31 @@
       ]
     },
     {
+      "ticker": "MU",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
       "ticker": "SQM",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "BVN",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "MU",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "SNDK",
       "failed": [
         "Radar"
       ]
@@ -38,67 +62,43 @@
       ]
     },
     {
-      "ticker": "MU",
-      "failed": [
-        "Sin setup temprano (movimiento ya desarrollado)"
-      ]
-    },
-    {
-      "ticker": "MU",
-      "failed": [
-        "Sin setup temprano (movimiento ya desarrollado)"
-      ]
-    },
-    {
-      "ticker": "TSM",
+      "ticker": "VLO",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "NXPI",
+      "ticker": "PARR",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "NXPI",
+      "ticker": "NEM",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "TSM",
+      "ticker": "QNST",
+      "failed": [
+        "Analysis"
+      ]
+    },
+    {
+      "ticker": "AA",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "PDD",
+      "ticker": "CTSH",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "POWL",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "POWL",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "YMM",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "ANET",
+      "ticker": "SHEL",
       "failed": [
         "Radar"
       ]
