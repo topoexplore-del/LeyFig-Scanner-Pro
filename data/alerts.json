@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22 20:04:14 (Hora Colombia)",
+  "checked_at": "2026-12-22 21:00:08 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
@@ -14,93 +14,9 @@
   "signals": [],
   "watchlist": [
     {
-      "ticker": "MU",
+      "ticker": "DDFA",
       "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "SQM",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "BVN",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "MU",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "SNDK",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "SMCI",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "VLO",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "PARR",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "NEM",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "QNST",
-      "failed": [
-        "Analysis"
-      ]
-    },
-    {
-      "ticker": "AA",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "CTSH",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "SHEL",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "OKE",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "ENS",
-      "failed": [
-        "Radar"
+        "Game Theory"
       ]
     }
   ]
