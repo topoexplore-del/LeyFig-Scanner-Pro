@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23 20:13:18 (Hora Colombia)",
+  "checked_at": "2026-12-23 21:04:43 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
@@ -12,12 +12,5 @@
   },
   "confirmed": 0,
   "signals": [],
-  "watchlist": [
-    {
-      "ticker": "DDFA",
-      "failed": [
-        "Game Theory"
-      ]
-    }
-  ]
+  "watchlist": []
 }
