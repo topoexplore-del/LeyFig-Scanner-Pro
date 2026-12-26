@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25 19:56:44 (Hora Colombia)",
+  "checked_at": "2026-12-25 20:47:38 (Hora Colombia)",
   "regime": {
     "regime": "BULL",
     "icon": "\ud83d\udfe2",
@@ -20,19 +20,85 @@
       ]
     },
     {
-      "ticker": "ANET",
+      "ticker": "SMCI",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "PLTR",
+      "ticker": "VLO",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "AVGO",
+      "ticker": "DINO",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "PARR",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "PBR",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "PBR",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "SHEL",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "COP",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "OKE",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "MATX",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "NXPI",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "NXPI",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "RDDT",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "PDD",
       "failed": [
         "Radar"
       ]
