@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28 19:06:46 (Hora Colombia)",
+  "checked_at": "2026-12-28 23:10:24 (Hora Colombia)",
   "regime": {
     "regime": "BULL",
     "icon": "\ud83d\udfe2",
@@ -86,6 +86,12 @@
       ]
     },
     {
+      "ticker": "META",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
       "ticker": "NXPI",
       "failed": [
         "Radar"
@@ -93,12 +99,6 @@
     },
     {
       "ticker": "RDDT",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "PDD",
       "failed": [
         "Radar"
       ]
